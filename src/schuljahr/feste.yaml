@@ -32,9 +32,6 @@ blocks:
             correct: false
             info: Christmas ist am 25. Dezember.
         explanation: Halloween feiert man am 31. Oktober, am Abend vor dem Feiertag All Hallows' Day.
-        links:
-          - title: Lernlandkarte Englisch · Feste in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/feste-uk/
   - type: section
     id: neu
     title: Die Feste im Kalender
@@ -76,18 +73,12 @@ blocks:
             right: 25 December
         distractors: [1 January]
         explanation: Halloween ist am 31. Oktober, Bonfire Night am 5. November und Christmas am 25. Dezember.
-        links:
-          - title: Lernlandkarte Englisch · Feste in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/feste-uk/
       - type: ordering
         id: feste-jahreslauf
         text: Bring die Feste in die Reihenfolge, wie sie im Jahr kommen, von Oktober bis Dezember.
         items: [Halloween, Bonfire Night, Christmas]
         explanation: Zuerst kommt Halloween am 31. Oktober, dann Bonfire Night am 5. November, zuletzt Christmas am 25. Dezember.
         hint: Schau auf das Datum im Kalender.
-        links:
-          - title: Lernlandkarte Englisch · Feste in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/feste-uk/
       - type: language-task
         id: feste-brauch
         languages: { source: de, target: en }
@@ -137,9 +128,6 @@ blocks:
         answer: false
         hint: Schau auf den Kalender. In welchem Monat steht Bonfire Night?
         explanation: Bonfire Night ist am 5. November, nicht im Juli.
-        links:
-          - title: Lernlandkarte Englisch · Feste in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/feste-uk/
   - type: section
     id: anwenden
     title: Selbst sagen und schreiben

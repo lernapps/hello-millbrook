@@ -33,9 +33,6 @@ blocks:
             correct: false
             info: Das heißt „Danke, Mr Hill“. Sophie möchte aber, dass er es noch einmal sagt.
         explanation: Mit Can you say that again, please? bittest du höflich darum, dass jemand etwas wiederholt.
-        links:
-          - title: Lernlandkarte Englisch · Classroom phrases
-            url: https://lernapps.net/apps/map/englisch/c/classroom-phrases/
   - type: section
     id: neu
     title: Ausdrücke für den Unterricht
@@ -95,9 +92,6 @@ blocks:
         distractors: [Open your books.]
         explanation: Der Ausdruck folgt der Situation. What's … in English? fragt nach dem englischen Wort, How do you spell it? nach der Schreibweise.
         hint: Frag dich, ob Sophie um Hilfe bittet, etwas nicht verstanden hat oder nach einem Wort fragt.
-        links:
-          - title: Lernlandkarte Englisch · Classroom phrases
-            url: https://lernapps.net/apps/map/englisch/c/classroom-phrases/
       - type: matching
         id: classroom-anweisungen
         text: Was sollen die Kinder tun? Ordne die Anweisung von Mr Hill zu.
@@ -112,9 +106,6 @@ blocks:
             right: Sich hinsetzen
         distractors: [Etwas aufschreiben]
         explanation: "Anweisungen verstehst du am Verb: open (öffnen), listen (zuhören), stand (stehen), sit (sitzen)."
-        links:
-          - title: Lernlandkarte Englisch · Classroom phrases
-            url: https://lernapps.net/apps/map/englisch/c/classroom-phrases/
       - type: language-task
         id: classroom-beschriften
         languages: { source: de, target: en }

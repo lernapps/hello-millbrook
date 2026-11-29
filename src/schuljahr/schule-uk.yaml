@@ -32,9 +32,6 @@ blocks:
             correct: false
             info: Einen Rucksack heißt bag. Wear heißt tragen oder anhaben.
         explanation: Wear heißt tragen. Ein uniform ist die Kleidung, die alle Kinder an der Schule tragen.
-        links:
-          - title: Lernlandkarte Englisch · Schule in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/schule-uk/
   - type: section
     id: neu
     title: Uniform und houses
@@ -63,9 +60,6 @@ blocks:
         answer: false
         hint: Lies noch einmal den Merke-Kasten.
         explanation: Ein house ist eine Gruppe von Kindern der Schule. Jedes Kind gehört zu einem house.
-        links:
-          - title: Lernlandkarte Englisch · Schule in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/schule-uk/
       - type: matching
         id: schule-uk-zuordnen
         text: Welcher englische Ausdruck gehört zu welchem deutschen?
@@ -78,9 +72,6 @@ blocks:
             right: In Millbrook haben wir houses.
         distractors: [In Millbrook haben wir Häuser zum Wohnen.]
         explanation: Don't wear heißt „tragen nicht“. Houses sind hier Gruppen von Kindern, keine Gebäude.
-        links:
-          - title: Lernlandkarte Englisch · Schule in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/schule-uk/
       - type: language-task
         id: schule-uk-hoeren
         languages: { source: de, target: en }
