@@ -32,9 +32,6 @@ blocks:
             correct: false
             info: Ein Pferd heißt horse.
         explanation: Ein noun ist ein Nomen, also ein Wort für ein Lebewesen oder eine Sache. Dog ist ein Beispiel.
-        links:
-          - title: Lernlandkarte Englisch · Grammatische Fachbegriffe
-            url: https://lernapps.net/apps/map/englisch/c/grammatik-fachbegriffe/
   - type: section
     id: neu
     title: Die Namen der Wortarten
@@ -72,9 +69,6 @@ blocks:
         distractors: [sentence]
         explanation: Book ist eine Sache, run sagt, was jemand tut, und big sagt, wie etwas ist.
         hint: Frag dich, ob das Wort sagt, was etwas ist, was jemand tut oder wie etwas ist.
-        links:
-          - title: Lernlandkarte Englisch · Grammatische Fachbegriffe
-            url: https://lernapps.net/apps/map/englisch/c/grammatik-fachbegriffe/
       - type: matching
         id: fachbegriffe-deutsch
         text: Ordne die englischen Fachbegriffe den deutschen zu.
@@ -90,9 +84,6 @@ blocks:
           - left: tense
             right: Zeitform
         explanation: Noun, verb und adjective sehen den deutschen Wörtern ähnlich. Sentence und tense musst du dir merken.
-        links:
-          - title: Lernlandkarte Englisch · Grammatische Fachbegriffe
-            url: https://lernapps.net/apps/map/englisch/c/grammatik-fachbegriffe/
       - type: language-task
         id: fachbegriffe-schreiben
         languages: { source: de, target: en }

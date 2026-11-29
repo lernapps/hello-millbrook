@@ -32,9 +32,6 @@ blocks:
             correct: false
             info: Kunst heißt Art.
         explanation: Maths ist Mathe. Auf Englisch kürzt man Mathematics zu Maths.
-        links:
-          - title: Lernlandkarte Englisch · Schule und Schulalltag
-            url: https://lernapps.net/apps/map/englisch/c/schule/
   - type: section
     id: neu
     title: Fächer und Stundenplan
@@ -84,9 +81,6 @@ blocks:
             right: Maths
         distractors: [History]
         explanation: PE steht für Sport, Science für Naturwissenschaften. Maths ist die englische Kurzform von Mathematics.
-        links:
-          - title: Lernlandkarte Englisch · Schule und Schulalltag
-            url: https://lernapps.net/apps/map/englisch/c/schule/
       - type: language-task
         id: schule-stundenplan
         languages: { source: de, target: en }
@@ -142,9 +136,6 @@ blocks:
         answer: true
         hint: Schau in die Tabelle „Schulfächer“.
         explanation: PE ist die Kurzform von Physical Education, also Sport.
-        links:
-          - title: Lernlandkarte Englisch · Schule und Schulalltag
-            url: https://lernapps.net/apps/map/englisch/c/schule/
   - type: section
     id: anwenden
     title: Selbst sagen und schreiben

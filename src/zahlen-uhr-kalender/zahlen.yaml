@@ -32,9 +32,6 @@ blocks:
             correct: false
             info: Drei heißt three.
         explanation: "Thirteen (13) endet auf -teen, thirty (30) auf -ty. Am Ende erkennst du den Unterschied."
-        links:
-          - title: Lernlandkarte Englisch · Zahlen und Preise
-            url: https://lernapps.net/apps/map/englisch/c/zahlen/
   - type: section
     id: neu
     title: Zahlen und Preise auf dem Poster
@@ -124,9 +121,6 @@ blocks:
         items: [twelve, thirteen, nineteen, twenty, thirty, one hundred]
         explanation: Twelve (12) kommt vor thirteen (13). Danach folgen nineteen (19), twenty (20), thirty (30) und one hundred (100).
         hint: Achte auf die Endungen. Zuerst kommen die Zahlen bis zwölf, dann -teen, dann twenty und thirty, zuletzt one hundred.
-        links:
-          - title: Lernlandkarte Englisch · Zahlen und Preise
-            url: https://lernapps.net/apps/map/englisch/c/zahlen/
       - type: language-task
         id: zahlen-hoeren
         languages: { source: de, target: en }
@@ -161,9 +155,6 @@ blocks:
         answer: true
         hint: Schau auf die Tabelle „Mit -teen und -ty“. Wie wird aus 4 die Zahl 14, wie die Zahl 40?
         explanation: Fourteen (-teen) ist 14, forty (-ty) ist 40. Bei 14 bleibt das u von four, bei 40 nicht.
-        links:
-          - title: Lernlandkarte Englisch · Zahlen und Preise
-            url: https://lernapps.net/apps/map/englisch/c/zahlen/
   - type: section
     id: anwenden
     title: Selbst sagen und schreiben

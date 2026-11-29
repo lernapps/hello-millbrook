@@ -32,9 +32,6 @@ blocks:
             correct: false
             info: Friend ist ein Nomen. Im Englischen schreibst du es klein.
         explanation: Im Englischen schreibst du den Satzanfang und Namen groß, Nomen aber klein.
-        links:
-          - title: Lernlandkarte Englisch · Großschreibung
-            url: https://lernapps.net/apps/map/englisch/c/grossschreibung/
   - type: section
     id: neu
     title: Wann schreibst du groß?
@@ -78,9 +75,6 @@ blocks:
             correct: false
             info: School ist ein Nomen und beginnt mitten im Satz klein.
         explanation: Namen, Wochentage und Monate schreibst du groß. Nomen schreibst du klein.
-        links:
-          - title: Lernlandkarte Englisch · Großschreibung
-            url: https://lernapps.net/apps/map/englisch/c/grossschreibung/
       - type: language-task
         id: grossschreibung-korrigieren
         languages: { source: de, target: en }
@@ -131,9 +125,6 @@ blocks:
         answer: true
         hint: Denk an den Merke-Kasten. Welche englischen Wörter schreibst du groß?
         explanation: Nomen wie dog, book oder school schreibst du im Englischen klein.
-        links:
-          - title: Lernlandkarte Englisch · Großschreibung
-            url: https://lernapps.net/apps/map/englisch/c/grossschreibung/
   - type: section
     id: anwenden
     title: Selbst schreiben

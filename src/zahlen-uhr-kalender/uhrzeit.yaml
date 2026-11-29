@@ -26,9 +26,6 @@ blocks:
             correct: false
             info: A quarter to seven ist 6:45, also eine Viertelstunde vor sieben.
         explanation: Bei einer vollen Stunde sagst du die Zahl und o'clock.
-        links:
-          - title: Lernlandkarte Englisch · Uhrzeit
-            url: https://lernapps.net/apps/map/englisch/c/uhrzeit/
   - type: section
     id: neu
     title: Past, to und die Uhr
@@ -121,9 +118,6 @@ blocks:
         distractors: ["3:45"]
         explanation: Bei past kommt die Minute nach der Stunde, bei to vor der nächsten Stunde. Five to three ist darum 2:55.
         hint: Bei to ist es noch die Stunde davor. A quarter to three ist noch nicht 3 Uhr.
-        links:
-          - title: Lernlandkarte Englisch · Uhrzeit
-            url: https://lernapps.net/apps/map/englisch/c/uhrzeit/
       - type: language-task
         id: uhrzeit-schreiben
         languages: { source: de, target: en }

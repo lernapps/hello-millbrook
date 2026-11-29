@@ -33,9 +33,6 @@ blocks:
             correct: false
             info: Goodbye heißt „Auf Wiedersehen“. Sophie kommt ja gerade erst an.
         explanation: Auf eine Begrüßung antwortest du mit einer Begrüßung und sagst deinen Namen.
-        links:
-          - title: Lernlandkarte Englisch · Begrüßung und Höflichkeit
-            url: https://lernapps.net/apps/map/englisch/c/gruss-hoeflichkeit/
   - type: section
     id: neu
     title: Die ersten Ausdrücke auf dem Poster
@@ -103,9 +100,6 @@ blocks:
         distractors: [Good night.]
         explanation: Der Ausdruck folgt der Situation. Sorry sagst du, wenn du etwas falsch gemacht hast, Excuse me, wenn du jemanden ansprichst.
         hint: Frag dich zuerst, ob Sophie grüßt, dankt, sich entschuldigt oder jemanden anspricht.
-        links:
-          - title: Lernlandkarte Englisch · Begrüßung und Höflichkeit
-            url: https://lernapps.net/apps/map/englisch/c/gruss-hoeflichkeit/
       - type: matching
         id: begruessung-aussprache
         text: Wie sprichst du das Wort aus? Ordne die Lesehilfe zu.
@@ -121,9 +115,6 @@ blocks:
         distractors: [gud-BI]
         explanation: Das große I in I'm und das bye in Goodbye sprichst du wie das deutsche „ei“. Das oo in good ist kurz. Die betonte Silbe von Goodbye ist die zweite.
         hint: Schau in die Tabelle „So sprichst du es“. Denk an das „ai“ wie in „Eis“.
-        links:
-          - title: Lernlandkarte Englisch · Begrüßung und Höflichkeit
-            url: https://lernapps.net/apps/map/englisch/c/gruss-hoeflichkeit/
       - type: language-task
         id: begruessung-tageszeit
         languages: { source: de, target: en }
@@ -190,9 +181,6 @@ blocks:
         answer: false
         hint: "Schau auf das Poster, im Kasten „Merke“: Wann sagst du Good night?"
         explanation: Good night sagst du zum Schlafengehen. Morgens grüßt Sophie mit Good morning.
-        links:
-          - title: Lernlandkarte Englisch · Begrüßung und Höflichkeit
-            url: https://lernapps.net/apps/map/englisch/c/gruss-hoeflichkeit/
   - type: section
     id: anwenden
     title: Selbst sagen und schreiben

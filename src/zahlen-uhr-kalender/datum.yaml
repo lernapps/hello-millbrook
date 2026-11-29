@@ -32,9 +32,6 @@ blocks:
             correct: false
             info: Montag ist ein Wochentag und heißt Monday, kein Monat.
         explanation: May ist der Mai. Monate und Wochentage kennst du oft schon aus dem Deutschen.
-        links:
-          - title: Lernlandkarte Englisch · Wochentage, Monate und Datum
-            url: https://lernapps.net/apps/map/englisch/c/datum/
   - type: section
     id: neu
     title: Wochentage, Monate und Daten
@@ -117,9 +114,6 @@ blocks:
         items: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
         explanation: Die Woche beginnt in Großbritannien mit Monday. Das Wochenende sind Saturday und Sunday.
         hint: Schau auf die Tabelle „Wochentage“ auf dem Poster.
-        links:
-          - title: Lernlandkarte Englisch · Wochentage, Monate und Datum
-            url: https://lernapps.net/apps/map/englisch/c/datum/
       - type: matching
         id: datum-monate
         text: Welcher englische Monat gehört zu welchem deutschen?
@@ -136,9 +130,6 @@ blocks:
             right: October
         distractors: [June]
         explanation: Viele Monate sehen aus wie im Deutschen. Aufpassen musst du bei January, March und July.
-        links:
-          - title: Lernlandkarte Englisch · Wochentage, Monate und Datum
-            url: https://lernapps.net/apps/map/englisch/c/datum/
       - type: language-task
         id: datum-ordnungszahlen
         languages: { source: de, target: en }
@@ -202,9 +193,6 @@ blocks:
         answer: true
         hint: Schau noch einmal in die Tabelle „Wochentage“.
         explanation: Auf dem Poster geht die Woche von Monday bis Sunday. Saturday und Sunday sind das Wochenende.
-        links:
-          - title: Lernlandkarte Englisch · Wochentage, Monate und Datum
-            url: https://lernapps.net/apps/map/englisch/c/datum/
   - type: section
     id: anwenden
     title: Selbst sagen und schreiben
